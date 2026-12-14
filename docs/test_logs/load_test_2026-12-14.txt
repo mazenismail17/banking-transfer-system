@@ -1,0 +1,9 @@
+# Excerpt of console output from a run on a team member's Windows machine, CockroachDB cluster via Docker (14 December 2026)
+Created 50 accounts in 0.22s (224.7 req/s) | statuses={201: 50}
+All 10 requests resolved to transfer_id=b235f6cf-f486-4df8-83c6-5c2eb04ce3ee | exact single debit/credit verified.
+409 on key reuse, 422 on invalid input, deposit replay OK
+Completed 60 transfers in 2.46s (24.4 txn/s) | statuses={201: 60} | sum conserved=4000.00
+SQL Gateway hits by node_id: {1: 10, 2: 11, 3: 9}
+App retry metrics: {'total_txns': 167, 'serialization_retries': 31, 'connection_retries': 0, 'failed_txns': 0}
+Leaseholders by node: {'1': 28, '2': 18, '3': 21}
+Replicas by node: {'1': 67, '2': 67, '3': 67}

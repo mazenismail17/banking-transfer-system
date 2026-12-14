@@ -1,0 +1,8 @@
+# Excerpt of console output from the same machine and date
+During outage -> ok=120, errors=0
+App metrics during outage: {'total_txns': 263, 'serialization_retries': 31, 'connection_retries': 1, 'failed_txns': 0}
+roach2 is_live: False (roach1, roach3 True)
+Final workload result -> ok=195, errors=0
+Final app metrics: {'total_txns': 366, 'serialization_retries': 31, 'connection_retries': 1, 'failed_txns': 0}
+Recovered: all three nodes is_live: True
+PASS: Cluster survived node failure with 0 unhandled application errors and recovered all 3 nodes.
